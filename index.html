@@ -4,16 +4,44 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cycalona Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
 
-  <body>
+ <body id="top">
+    <nav class="navbar">
+      <div class="logo">CYCALONA</div>
+
+      <ul class="nav-links">
+       <li><a href="#top">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
     <header>
+      <h2 class="intro-text">Hi, I’m</h2>
+
       <h1>Cycalona Villani</h1>
-      <p>
-        Software Developer • Dashboard Builder • App Creator • Problem Solver
+
+      <p class="title-text">Full Stack Web Developer</p>
+
+      <p class="hero-description">
+        I build modern, responsive, and high-performing web applications,
+        dashboards, APIs, and real-world tools with beautiful user experiences.
       </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View Projects</a>
+
+        <a href="#contact" class="btn btn-purple"> Contact Me </a>
+      </div>
     </header>
 
     <main>
@@ -33,7 +61,8 @@
       </section>
 
       <section>
-        <h2>Featured Projects</h2>
+       <section id="projects">
+  <h2>Featured Projects</h2>
 
         <div class="project-grid">
           <div class="project-card">
@@ -102,35 +131,73 @@
       </section>
 
       <section>
-        <h2>Skills</h2>
+       <section id="skills">
+  <h2>Skills</h2>
 
         <div class="project-grid">
           <div class="project-card">
-            <h3>Development</h3>
+            <h3>Full Stack Development</h3>
 
-            <p>HTML, CSS, JavaScript, Node.js, APIs, GitHub, VS Code</p>
+            <p>
+              HTML, CSS, JavaScript, TypeScript, React, Vue.js, Node.js,
+              Express, REST APIs, responsive web design, frontend and backend
+              development
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>Frameworks & Libraries</h3>
+
+            <p>
+              React, Vue, Lightweight Charts, npm, Vite, GitHub Pages, modern
+              component-based UI development
+            </p>
           </div>
 
           <div class="project-card">
             <h3>Data & Dashboards</h3>
 
             <p>
-              Power BI, Excel, reporting dashboards, workflow analysis, metrics
-              visualization
+              Power BI, Excel, dashboard reporting, workflow analysis, metrics
+              visualization, operational reporting
             </p>
           </div>
 
           <div class="project-card">
-            <h3>Tools</h3>
+            <h3>Tools & Platforms</h3>
 
-            <p>Git, GitHub Pages, Power Automate, SharePoint, Teams</p>
+            <p>
+              Git, GitHub, VS Code, Power Automate, SharePoint, Microsoft Teams,
+              APIs, MacOS development environment
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>Current Interests</h3>
+
+            <p>
+              AI-assisted development, trading dashboards, mobile app concepts,
+              automation systems, identity verification tools
+            </p>
           </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <p>© 2026 Cycalona Villani</p>
+    <footer id="contact">
+      <h2>Let’s Connect</h2>
+
+      <p>
+        Interested in collaborating, development work, dashboards, or app ideas?
+      </p>
+
+      <div class="footer-links">
+        <a href="https://github.com/CyclonaGowen" target="_blank"> GitHub </a>
+
+        <a href="mailto:megalodonfish@gmail.com"> Email </a>
+      </div>
+
+      <p class="copyright">© 2026 Cycalona Villani</p>
     </footer>
   </body>
 </html>
